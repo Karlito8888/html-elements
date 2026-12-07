@@ -3,14 +3,14 @@
 # actually opened. A skill missing here is invisible, so add a family before relying on it.
 skills:
   includeSkills:
-  - cf-cli
-  - cloudflare
-  - diagnosing-bugs
-  - find-docs
-  - frameworks-on-cloudflare
-  - grilling
-  - llms-txt
-  - ponytail*
-  - rapport-html
-  - workers-best-practices
-  - wrangler
+    - cf-cli
+    - cloudflare
+    - diagnosing-bugs
+    - find-docs
+    - frameworks-on-cloudflare
+    - grilling
+    - llms-txt
+    - ponytail*
+    - rapport-html
+    - workers-best-practices
+    - wrangler
