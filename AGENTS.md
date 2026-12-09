@@ -2,7 +2,7 @@
 
 `https://html.charmaweb.com`, remote `Karlito8888/html-elements`, branch `main`. Project
 card: `~/.omp/agent/bank/html-elements.md`. Sibling of `~/Bureau/css` with the same mechanics
-(sync, previews, showcases, deployment): a change to a shared mechanic goes to both repos.
+(sync, previews, showcases, deployment).
 
 ## Commands
 
