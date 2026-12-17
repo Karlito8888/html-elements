@@ -30,8 +30,8 @@ vp run preview  # serve dist/ on 4340 (daemonized: `vpx astro preview stop`)
 ## Deployment
 
 Cloudflare Worker `html-elements` in the `charmaweb11@gmail.com` account, deployed by
-`.github/workflows/deploy.yml` on every push to `main` (secret `CLOUDFLARE_API_TOKEN`,
-variable `CLOUDFLARE_ACCOUNT_ID`).
+Cloudflare Workers Builds on every push to `main` (build `vp run gate`, settings in the
+dashboard, Settings > Build).
 
 ## Licences
 
