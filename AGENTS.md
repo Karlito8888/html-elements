@@ -21,8 +21,8 @@ vp run preview  # serve dist/ on 4340 (daemonized: `vpx astro preview stop`)
 ## Data
 
 - `scripts/sync.ts` is the only writer of `data/`; `src/data.ts` holds the types both sides share.
-- `data/sources.json` changes on almost every run; the weekly workflow opens a pull request
-  only when `data/elements.json` changes.
+- `data/sources.json` changes on almost every run; the weekly `scripts/sync-pr.sh` (user timer
+  `html-sync.timer`, Monday 06:00 UTC) opens a pull request only when `data/elements.json` changes.
 - Read `docs/agents/showcases.md` when changing the sync parsing, a section showcase or the
   preview X-ray: it holds the source table, the showcase build contract and the `validate`
   tolerances.
